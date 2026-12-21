@@ -2,7 +2,7 @@ gametitle=Burnout Revenge (U) (SLUS-21242)
 
 [Burnout Revenge: Definitive Edition\Re-Balanced\Challenge\Medal Goals\Hell Plus]
 author= Chrome4fan4
-description=All 90 sets tightened against stock. Time limits at least 3% shorter. Race, Eliminator and Grand Prix also scale rating gains to 85% at OK, 75% at Good and 65% at Great. Experimental. Choose one preset. Back up saves. Cold boot.
+description=All 90 sets tightened against stock. Time limits at least 3% shorter. Race, Eliminator and Grand Prix also scale rating gains to 85% at OK, 75% at Good and 65% at Great. Choose one preset. Back up saves. Cold boot.
 patch=1,EE,000D0000,word,8C8206DC
 patch=1,EE,000D0004,word,1040002A
 patch=1,EE,000D0008,word,00000000
