@@ -2,7 +2,7 @@ gametitle=Burnout Revenge (U) (SLUS-21242)
 
 [Burnout Revenge: Definitive Edition\Re-Balanced\Challenge\Medal Goals\Hell Plus]
 author= Chrome4fan4
-description=All 90 sets tightened against stock. Score targets at least +15% gold, +10% silver, +5% bronze. Time limits at least 3% shorter. Choose one preset. Back up saves.
+description=All 90 sets tightened against stock. Time limits at least 3% shorter. Race, Eliminator and Grand Prix also scale rating gains to 85% at OK, 75% at Good and 65% at Great. Experimental. Choose one preset. Back up saves. Cold boot.
 patch=1,EE,000D0000,word,8C8206DC
 patch=1,EE,000D0004,word,1040002A
 patch=1,EE,000D0008,word,00000000
@@ -773,4 +773,21 @@ patch=1,EE,002C65CC,word,24180000
 patch=1,EE,002C65C8,word,08034000
 patch=1,EE,002C65F4,word,24180001
 patch=1,EE,002C65F0,word,08034000
-
+patch=1,EE,E0030000,extended,01C10B30
+patch=1,EE,204D1E00,extended,3A5ED28A
+patch=1,EE,204D1E04,extended,3983126E
+patch=1,EE,204D1E08,extended,3908509C
+patch=1,EE,E0030005,extended,01C10B30
+patch=1,EE,204D1E00,extended,3A5ED28A
+patch=1,EE,204D1E04,extended,3983126E
+patch=1,EE,204D1E08,extended,3908509C
+patch=1,EE,E0030008,extended,01C10B30
+patch=1,EE,204D1E00,extended,3A5ED28A
+patch=1,EE,204D1E04,extended,3983126E
+patch=1,EE,204D1E08,extended,3908509C
+patch=1,EE,E0050000,extended,11C10B30
+patch=1,EE,E0040005,extended,11C10B30
+patch=1,EE,E0030008,extended,11C10B30
+patch=1,EE,204D1E00,extended,3A83126F
+patch=1,EE,204D1E04,extended,39AEC33E
+patch=1,EE,204D1E08,extended,3951B717
